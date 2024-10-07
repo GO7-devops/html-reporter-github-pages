@@ -86,7 +86,7 @@ runs:
         SEARCH_STRING='gh version'
         if [[ "$GH_VERSION" == *"$SEARCH_STRING"* ]]; then
           echo "GH CLI PRESENT"
-          export GH_CLI_PRESENT=false
+          export GH_CLI_PRESENT=true
         else
           export GH_CLI_PRESENT=false
           echo "GH CLI NOT PRESENT"
