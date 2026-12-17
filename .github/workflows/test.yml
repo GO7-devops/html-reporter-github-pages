@@ -3,10 +3,16 @@ name: test
 on:
   workflow_dispatch:
 
+permissions:
+  contents: read
+
 jobs:
 
   test:
     runs-on: ubuntu-latest
+    permissions:
+      contents: write # html-reporter-github-pages pushes the gh-pages branch with github.token
+      pages: read # html-reporter-github-pages reads the Pages site via the API
 
     steps:
       - name: Checkout Git Repo
